@@ -1,0 +1,36 @@
+{
+ "name": "toy_swiglu_clamp",
+ "op": "swiglu_clamp",
+ "scale": "toy",
+ "params": {
+  "limit": 10.0,
+  "rule": "up clamped to [-L, L], gate clamped to <= L only, out = silu(gate)*up"
+ },
+ "tolerance": {
+  "kind": "norm",
+  "rel_l2": 1e-05
+ },
+ "arrays": {
+  "in_gate": {
+   "dtype": "float32",
+   "shape": [
+    8,
+    64
+   ]
+  },
+  "in_up": {
+   "dtype": "float32",
+   "shape": [
+    8,
+    64
+   ]
+  },
+  "out_y": {
+   "dtype": "float64",
+   "shape": [
+    8,
+    64
+   ]
+  }
+ }
+}

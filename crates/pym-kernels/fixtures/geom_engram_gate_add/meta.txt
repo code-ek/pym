@@ -1,0 +1,7 @@
+A in_h float32 3 4 4 5120
+A in_key float32 3 4 4 5120
+A in_value float32 2 4 5120
+A w_q_weight float32 2 4 5120
+A w_k_weight float32 2 4 5120
+A out_h float64 3 4 4 5120
+A out_gate float64 2 4 4

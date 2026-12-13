@@ -1,0 +1,77 @@
+{
+ "name": "toy_expert_ffn",
+ "op": "expert_ffn",
+ "scale": "toy",
+ "params": {
+  "limit": 1.5,
+  "meaning": "one routed expert (fp4 weights, dequantised) in the FP32 profile, routing weight applied before w2"
+ },
+ "tolerance": {
+  "kind": "norm",
+  "rel_l2": 1e-05
+ },
+ "arrays": {
+  "in_x": {
+   "dtype": "float32",
+   "shape": [
+    3,
+    128
+   ]
+  },
+  "in_route_w": {
+   "dtype": "float32",
+   "shape": [
+    3
+   ]
+  },
+  "w_w1_packed": {
+   "dtype": "uint8",
+   "shape": [
+    64,
+    64
+   ]
+  },
+  "w_w1_scale": {
+   "dtype": "uint8",
+   "shape": [
+    64,
+    4
+   ]
+  },
+  "w_w3_packed": {
+   "dtype": "uint8",
+   "shape": [
+    64,
+    64
+   ]
+  },
+  "w_w3_scale": {
+   "dtype": "uint8",
+   "shape": [
+    64,
+    4
+   ]
+  },
+  "w_w2_packed": {
+   "dtype": "uint8",
+   "shape": [
+    128,
+    32
+   ]
+  },
+  "w_w2_scale": {
+   "dtype": "uint8",
+   "shape": [
+    128,
+    2
+   ]
+  },
+  "out_y": {
+   "dtype": "float64",
+   "shape": [
+    3,
+    128
+   ]
+  }
+ }
+}

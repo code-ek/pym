@@ -1,0 +1,31 @@
+{
+ "name": "toy_fmt_tables",
+ "op": "fmt_tables",
+ "scale": "toy",
+ "params": {
+  "meaning": "decode tables: e4m3 byte -> value (NaN at 0x7f 0xff), fp4 nibble -> value, e8m0 byte -> value"
+ },
+ "tolerance": {
+  "kind": "exact"
+ },
+ "arrays": {
+  "out_e4m3": {
+   "dtype": "float64",
+   "shape": [
+    256
+   ]
+  },
+  "out_fp4": {
+   "dtype": "float64",
+   "shape": [
+    16
+   ]
+  },
+  "out_e8m0": {
+   "dtype": "float64",
+   "shape": [
+    256
+   ]
+  }
+ }
+}

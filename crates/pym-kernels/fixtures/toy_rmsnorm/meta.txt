@@ -1,0 +1,4 @@
+P eps 1e-20
+A in_x float32 2 6 128
+A w_weight float32 1 128
+A out_y float64 2 6 128

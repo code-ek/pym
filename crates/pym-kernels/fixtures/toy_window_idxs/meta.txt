@@ -1,0 +1,11 @@
+P window 8
+A out_ring_prefill_T1 int64 2 1 1
+A out_ring_prefill_T5 int64 2 5 5
+A out_ring_prefill_T8 int64 2 8 8
+A out_ring_prefill_T13 int64 2 13 8
+A out_ring_decode_pos0 int64 2 1 8
+A out_ring_decode_pos3 int64 2 1 8
+A out_ring_decode_pos7 int64 2 1 8
+A out_ring_decode_pos8 int64 2 1 8
+A out_ring_decode_pos26 int64 2 1 8
+A out_positions_0_to_win_plus_2 int64 2 11 8

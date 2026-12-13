@@ -1,0 +1,43 @@
+{
+ "name": "toy_fp8_act_quant",
+ "op": "fp8_act_quant",
+ "scale": "toy",
+ "params": {
+  "block": 32,
+  "scale_rule": "scale = 2^ceil(log2(max(amax,1e-4)/448)), codes = e4m3_rne(clamp(x/scale))",
+  "meaning": "official act_quant(x, 32, ue8m0) used before every fp8/fp4 GEMM"
+ },
+ "tolerance": {
+  "kind": "exact"
+ },
+ "arrays": {
+  "in_x": {
+   "dtype": "float32",
+   "shape": [
+    7,
+    160
+   ]
+  },
+  "out_codes": {
+   "dtype": "uint8",
+   "shape": [
+    7,
+    160
+   ]
+  },
+  "out_scale_e8m0": {
+   "dtype": "uint8",
+   "shape": [
+    7,
+    5
+   ]
+  },
+  "out_dequant": {
+   "dtype": "float64",
+   "shape": [
+    7,
+    160
+   ]
+  }
+ }
+}

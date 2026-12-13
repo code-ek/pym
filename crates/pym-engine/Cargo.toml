@@ -1,0 +1,57 @@
+[package]
+name = "pym-engine"
+version = "0.0.1"
+edition.workspace = true
+license.workspace = true
+description = "Integration crate of the Pym engine: a real Backend for pym-runtime built from pym-gguf, pym-cpu (and pym-kernels with feature cuda), plus the pym-server binary."
+
+[lib]
+name = "pym_engine"
+path = "src/lib.rs"
+
+[[bin]]
+name = "pym-server"
+path = "src/bin/pym-server.rs"
+
+[[bin]]
+name = "pym-toy-convert"
+path = "src/bin/pym-toy-convert.rs"
+
+[[bin]]
+name = "pym-dump"
+path = "src/bin/pym-dump.rs"
+
+[[bin]]
+name = "pym-trace2sim"
+path = "src/bin/pym-trace2sim.rs"
+
+[[bin]]
+name = "pym-bench-model"
+path = "src/bin/pym-bench-model.rs"
+
+[features]
+default = []
+# GPU path: calls pym-kernels. On a machine without nvcc only compile checks are possible:
+#   PYM_SKIP_NVCC=1 cargo check -p pym-engine --features cuda
+cuda = ["pym-kernels/cuda"]
+
+[dependencies]
+pym-gguf = { path = "../pym-gguf" }
+pym-runtime = { path = "../pym-runtime" }
+pym-cpu = { path = "../pym-cpu", features = ["gguf"] }
+pym-sim = { path = "../pym-sim" }
+pym-kernels = { path = "../pym-kernels" }
+serde_json = { version = "1", features = ["preserve_order"] }
+memmap2 = "0.9"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "net", "signal"] }
+axum = { version = "0.8", default-features = false, features = ["http1", "tokio", "json", "query"] }
+
+[dev-dependencies]
+
+[[test]]
+name = "toy_engine"
+path = "../../tests/toy_engine.rs"
+
+[[test]]
+name = "toy_http"
+path = "../../tests/toy_http.rs"

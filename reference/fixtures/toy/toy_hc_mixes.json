@@ -1,0 +1,63 @@
+{
+ "name": "toy_hc_mixes",
+ "op": "hc_mixes",
+ "scale": "toy",
+ "params": {
+  "meaning": "rms normalise the flattened [hc*D] stream (eps 1e-20), project with hc_fn, then hc_split_sinkhorn"
+ },
+ "tolerance": {
+  "kind": "norm",
+  "rel_l2": 1e-05
+ },
+ "arrays": {
+  "in_x": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    4,
+    128
+   ]
+  },
+  "w_fn": {
+   "dtype": "float32",
+   "shape": [
+    24,
+    512
+   ]
+  },
+  "w_scale": {
+   "dtype": "float32",
+   "shape": [
+    3
+   ]
+  },
+  "w_base": {
+   "dtype": "float32",
+   "shape": [
+    24
+   ]
+  },
+  "out_pre": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    4
+   ]
+  },
+  "out_post": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    4
+   ]
+  },
+  "out_comb": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    4,
+    4
+   ]
+  }
+ }
+}

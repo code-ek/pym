@@ -1,0 +1,6 @@
+P scale 0.125
+A in_q float32 3 6 4 64
+A in_kv float32 2 40 64
+A w_sink float32 1 4
+A in_idx int32 2 6 12
+A out_o float64 3 6 4 64

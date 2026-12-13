@@ -1,0 +1,56 @@
+{
+ "name": "toy_compress_pool",
+ "op": "compress_pool",
+ "scale": "toy",
+ "params": {
+  "rule": "ratio r>1: per channel softmax over the r tokens of a group of the score, weighted sum of kv. ratio 1: no pooling. 9 tokens at ratio 2 give 4 groups, the 9th waits in state, RMSNorm and rope are applied AFTER (see compressor in model.py)"
+ },
+ "tolerance": {
+  "kind": "norm",
+  "rel_l2": 1e-05
+ },
+ "arrays": {
+  "in_kv_r2": {
+   "dtype": "float32",
+   "shape": [
+    9,
+    64
+   ]
+  },
+  "in_score_r2": {
+   "dtype": "float32",
+   "shape": [
+    9,
+    64
+   ]
+  },
+  "in_kv_r1": {
+   "dtype": "float32",
+   "shape": [
+    5,
+    64
+   ]
+  },
+  "in_score_r1": {
+   "dtype": "float32",
+   "shape": [
+    5,
+    64
+   ]
+  },
+  "out_latent_r2": {
+   "dtype": "float64",
+   "shape": [
+    4,
+    64
+   ]
+  },
+  "out_latent_r1": {
+   "dtype": "float64",
+   "shape": [
+    5,
+    64
+   ]
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "name": "toy_hc_split_sinkhorn",
+ "op": "hc_split_sinkhorn",
+ "scale": "toy",
+ "params": {
+  "hc": 4,
+  "iters": 20,
+  "eps": 1e-06,
+  "layout": "mixes[:hc]=pre, [hc:2hc]=post, [2hc:]=comb row-major [from, to]"
+ },
+ "tolerance": {
+  "kind": "norm",
+  "rel_l2": 1e-05
+ },
+ "arrays": {
+  "in_mixes": {
+   "dtype": "float32",
+   "shape": [
+    24,
+    24
+   ]
+  },
+  "w_scale": {
+   "dtype": "float32",
+   "shape": [
+    3
+   ]
+  },
+  "w_base": {
+   "dtype": "float32",
+   "shape": [
+    24
+   ]
+  },
+  "out_pre": {
+   "dtype": "float64",
+   "shape": [
+    24,
+    4
+   ]
+  },
+  "out_post": {
+   "dtype": "float64",
+   "shape": [
+    24,
+    4
+   ]
+  },
+  "out_comb": {
+   "dtype": "float64",
+   "shape": [
+    24,
+    4,
+    4
+   ]
+  }
+ }
+}

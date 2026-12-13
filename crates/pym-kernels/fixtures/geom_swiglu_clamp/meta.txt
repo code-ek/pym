@@ -1,0 +1,4 @@
+P limit 10.0
+A in_gate float32 2 8 64
+A in_up float32 2 8 64
+A out_y float64 2 8 64

@@ -1,0 +1,68 @@
+{
+ "name": "toy_dspark_markov_conf",
+ "op": "dspark_markov_conf",
+ "scale": "toy",
+ "params": {
+  "rule": "logits[i] += markov_embed[prev_i] @ markov_head^T (prev_i = token chosen at i-1, sequential), confidence = proj(cat(hidden, markov_embed))"
+ },
+ "tolerance": {
+  "kind": "norm",
+  "rel_l2": 1e-05
+ },
+ "arrays": {
+  "in_logits": {
+   "dtype": "float32",
+   "shape": [
+    3,
+    97
+   ]
+  },
+  "in_prev": {
+   "dtype": "int64",
+   "shape": [
+    3
+   ]
+  },
+  "in_x": {
+   "dtype": "float32",
+   "shape": [
+    3,
+    128
+   ]
+  },
+  "w_markov_embed": {
+   "dtype": "float32",
+   "shape": [
+    97,
+    16
+   ]
+  },
+  "w_markov_head": {
+   "dtype": "float32",
+   "shape": [
+    97,
+    16
+   ]
+  },
+  "w_conf": {
+   "dtype": "float32",
+   "shape": [
+    1,
+    144
+   ]
+  },
+  "out_logits": {
+   "dtype": "float64",
+   "shape": [
+    3,
+    97
+   ]
+  },
+  "out_conf": {
+   "dtype": "float64",
+   "shape": [
+    3
+   ]
+  }
+ }
+}

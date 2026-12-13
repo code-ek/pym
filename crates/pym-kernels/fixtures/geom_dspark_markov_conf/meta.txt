@@ -1,0 +1,8 @@
+A in_logits float32 2 5 97
+A in_prev int64 1 5
+A in_x float32 2 5 5120
+A w_markov_embed float32 2 97 256
+A w_markov_head float32 2 97 256
+A w_conf float32 2 1 5376
+A out_logits float64 2 5 97
+A out_conf float64 1 5

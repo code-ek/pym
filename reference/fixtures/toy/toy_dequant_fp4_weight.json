@@ -1,0 +1,34 @@
+{
+ "name": "toy_dequant_fp4_weight",
+ "op": "dequant_fp4_weight",
+ "scale": "toy",
+ "params": {
+  "layout": "expert weight [out,in] packed [out,in/2]: element 2j LOW nibble, 2j+1 HIGH nibble. scale [out,in/32] e8m0 bytes. real files call this dtype I8"
+ },
+ "tolerance": {
+  "kind": "exact"
+ },
+ "arrays": {
+  "w_packed": {
+   "dtype": "uint8",
+   "shape": [
+    64,
+    64
+   ]
+  },
+  "w_scale": {
+   "dtype": "uint8",
+   "shape": [
+    64,
+    4
+   ]
+  },
+  "out_dense": {
+   "dtype": "float64",
+   "shape": [
+    64,
+    128
+   ]
+  }
+ }
+}

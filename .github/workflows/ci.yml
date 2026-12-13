@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  cpu-tests:
+    name: Rust CPU Workspace & CUDA FFI Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Type-check CUDA feature gate (without nvcc)
+        env:
+          PYM_SKIP_NVCC: "1"
+        run: cargo check -p pym-engine --features cuda --all-targets
+      - name: Run CPU workspace tests
+        run: cargo test --workspace

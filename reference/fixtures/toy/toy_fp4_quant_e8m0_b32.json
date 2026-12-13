@@ -1,0 +1,50 @@
+{
+ "name": "toy_fp4_quant_e8m0_b32",
+ "op": "fp4_quant_e8m0_b32",
+ "scale": "toy",
+ "params": {
+  "block": 32,
+  "scale_rule": "scale = 2^ceil(log2(max(amax,6*2^-126)/6)), nibble = e2m1_rne(clamp(x/scale))",
+  "meaning": "indexer q and k quantisation (fp4_act_quant default)"
+ },
+ "tolerance": {
+  "kind": "exact"
+ },
+ "arrays": {
+  "in_x": {
+   "dtype": "float32",
+   "shape": [
+    9,
+    128
+   ]
+  },
+  "out_nibbles": {
+   "dtype": "uint8",
+   "shape": [
+    9,
+    128
+   ]
+  },
+  "out_packed": {
+   "dtype": "uint8",
+   "shape": [
+    9,
+    64
+   ]
+  },
+  "out_scale_e8m0": {
+   "dtype": "uint8",
+   "shape": [
+    9,
+    4
+   ]
+  },
+  "out_dequant": {
+   "dtype": "float64",
+   "shape": [
+    9,
+    128
+   ]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "name": "toy_bf16_round",
+ "op": "bf16_round",
+ "scale": "toy",
+ "params": {
+  "meaning": "round float32 to bfloat16, ties to even. output = uint16 bit patterns"
+ },
+ "tolerance": {
+  "kind": "exact"
+ },
+ "arrays": {
+  "in_x": {
+   "dtype": "float32",
+   "shape": [
+    64,
+    33
+   ]
+  },
+  "out_bits": {
+   "dtype": "uint16",
+   "shape": [
+    64,
+    33
+   ]
+  }
+ }
+}

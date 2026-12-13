@@ -1,0 +1,75 @@
+{
+ "name": "toy_rope_tables",
+ "op": "rope_tables",
+ "scale": "toy",
+ "params": {
+  "rd": 16,
+  "meaning": "inverse frequencies and cos/sin. angle = pos * inv_freq formed in float64",
+  "swa": {
+   "base": 10000.0,
+   "original_seq_len": 0,
+   "factor": 4.0,
+   "beta_fast": 32,
+   "beta_slow": 1
+  },
+  "yarn": {
+   "base": 40000.0,
+   "original_seq_len": 32,
+   "factor": 4.0,
+   "beta_fast": 32,
+   "beta_slow": 1
+  }
+ },
+ "tolerance": {
+  "kind": "norm",
+  "rel_l2": 1e-12
+ },
+ "arrays": {
+  "in_positions": {
+   "dtype": "int64",
+   "shape": [
+    11
+   ]
+  },
+  "out_inv_freq_swa": {
+   "dtype": "float64",
+   "shape": [
+    8
+   ]
+  },
+  "out_cos_swa": {
+   "dtype": "float64",
+   "shape": [
+    11,
+    8
+   ]
+  },
+  "out_sin_swa": {
+   "dtype": "float64",
+   "shape": [
+    11,
+    8
+   ]
+  },
+  "out_inv_freq_yarn": {
+   "dtype": "float64",
+   "shape": [
+    8
+   ]
+  },
+  "out_cos_yarn": {
+   "dtype": "float64",
+   "shape": [
+    11,
+    8
+   ]
+  },
+  "out_sin_yarn": {
+   "dtype": "float64",
+   "shape": [
+    11,
+    8
+   ]
+  }
+ }
+}

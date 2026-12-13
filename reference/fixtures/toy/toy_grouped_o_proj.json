@@ -1,0 +1,38 @@
+{
+ "name": "toy_grouped_o_proj",
+ "op": "grouped_o_proj",
+ "scale": "toy",
+ "params": {
+  "groups": 2,
+  "o_lora": 32,
+  "rule": "heads split into G consecutive groups. group g: out[g] = wo_a[g*ol:(g+1)*ol] @ o_g (block diagonal)"
+ },
+ "tolerance": {
+  "kind": "norm",
+  "rel_l2": 1e-05
+ },
+ "arrays": {
+  "in_o": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    4,
+    64
+   ]
+  },
+  "w_wo_a": {
+   "dtype": "float32",
+   "shape": [
+    64,
+    128
+   ]
+  },
+  "out_y": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    64
+   ]
+  }
+ }
+}

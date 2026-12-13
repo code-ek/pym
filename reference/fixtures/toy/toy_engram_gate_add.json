@@ -1,0 +1,66 @@
+{
+ "name": "toy_engram_gate_add",
+ "op": "engram_gate_add",
+ "scale": "toy",
+ "params": {
+  "rule": "dot=sum_d(h*qw*kw*key)*rstd/sqrt(D), rstd = rsqrt(mean h^2+eps)*rsqrt(mean key^2+eps) per copy, gate=sigmoid(sign(dot)*sqrt(max(|dot|,1e-6))), h += gate*value"
+ },
+ "tolerance": {
+  "kind": "norm",
+  "rel_l2": 1e-05
+ },
+ "arrays": {
+  "in_h": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    4,
+    128
+   ]
+  },
+  "in_key": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    4,
+    128
+   ]
+  },
+  "in_value": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    128
+   ]
+  },
+  "w_q_weight": {
+   "dtype": "float32",
+   "shape": [
+    4,
+    128
+   ]
+  },
+  "w_k_weight": {
+   "dtype": "float32",
+   "shape": [
+    4,
+    128
+   ]
+  },
+  "out_h": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    4,
+    128
+   ]
+  },
+  "out_gate": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    4
+   ]
+  }
+ }
+}

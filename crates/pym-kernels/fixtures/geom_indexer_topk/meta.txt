@@ -1,0 +1,13 @@
+P ratio 2
+P topk 6
+P candidate_blocks 4
+P block_size 8
+P offset 1000
+A in_q float32 3 24 32 128
+A in_k float32 2 12 128
+A in_w float32 2 24 32
+A in_compress_len int64 1 24
+A out_scores float64 2 24 12
+A out_candidate_mask uint8 2 24 12
+A out_idx_full int64 2 24 6
+A out_idx_candidates int64 2 24 6

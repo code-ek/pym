@@ -1,0 +1,14 @@
+[package]
+name = "pym-kernels"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+description = "CUDA kernels (sm_75 to sm_89, tuned for sm_86) and a CPU reference for the Pym engine. GPU code is behind the `cuda` feature."
+build = "build.rs"
+
+[features]
+default = []
+# Compile the CUDA sources with nvcc and link them. Without this feature the crate is pure Rust (CPU reference only) and builds on a Mac.
+cuda = []
+
+[dependencies]

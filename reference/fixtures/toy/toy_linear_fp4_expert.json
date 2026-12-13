@@ -1,0 +1,49 @@
+{
+ "name": "toy_linear_fp4_expert",
+ "op": "linear_fp4_expert",
+ "scale": "toy",
+ "params": {
+  "meaning": "routed expert GEMM: fp8 activation (block 32) x fp4 weight (1x32 scales)"
+ },
+ "tolerance": {
+  "kind": "norm",
+  "rel_l2": 1e-05
+ },
+ "arrays": {
+  "in_x": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    128
+   ]
+  },
+  "w_packed": {
+   "dtype": "uint8",
+   "shape": [
+    64,
+    64
+   ]
+  },
+  "w_scale": {
+   "dtype": "uint8",
+   "shape": [
+    64,
+    4
+   ]
+  },
+  "out_actquant": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    64
+   ]
+  },
+  "out_plain": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    64
+   ]
+  }
+ }
+}

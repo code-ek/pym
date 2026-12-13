@@ -1,0 +1,34 @@
+{
+ "name": "toy_dequant_fp8_weight",
+ "op": "dequant_fp8_weight",
+ "scale": "toy",
+ "params": {
+  "layout": "weight [out,in] e4m3 codes, scale [ceil(out/32), ceil(in/32)] e8m0 bytes, value = code * 2^(byte-127)"
+ },
+ "tolerance": {
+  "kind": "exact"
+ },
+ "arrays": {
+  "w_codes": {
+   "dtype": "uint8",
+   "shape": [
+    73,
+    96
+   ]
+  },
+  "w_scale": {
+   "dtype": "uint8",
+   "shape": [
+    3,
+    3
+   ]
+  },
+  "out_dense": {
+   "dtype": "float64",
+   "shape": [
+    73,
+    96
+   ]
+  }
+ }
+}

@@ -1,0 +1,6 @@
+P block 16
+A in_x float32 2 9 512
+A out_nibbles uint8 2 9 512
+A out_packed uint8 2 9 256
+A out_scale float64 2 9 32
+A out_dequant float64 2 9 512

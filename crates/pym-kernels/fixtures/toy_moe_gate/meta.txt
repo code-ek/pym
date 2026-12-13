@@ -1,0 +1,6 @@
+P topk 2
+P route_scale 1.5
+A w_bias float32 1 8
+A out_logits float64 2 18 8
+A out_idx int64 2 18 2
+A out_weights float64 2 18 2

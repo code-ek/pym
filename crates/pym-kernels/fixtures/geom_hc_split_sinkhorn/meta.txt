@@ -1,0 +1,9 @@
+P hc 4
+P iters 20
+P eps 1e-06
+A in_mixes float32 2 16 24
+A w_scale float32 1 3
+A w_base float32 1 24
+A out_pre float64 2 16 4
+A out_post float64 2 16 4
+A out_comb float64 3 16 4 4

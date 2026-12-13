@@ -1,0 +1,28 @@
+{
+ "name": "toy_engram_hash",
+ "op": "engram_hash",
+ "scale": "toy",
+ "params": {
+  "rule": "ids are already COMPRESSED ids. history before position 0 is the pad id. hash of the (i+1)-gram ending here = (c0*m0 ^ c1*m1 ^ ...) % prime + offset",
+  "pad_id": 2
+ },
+ "tolerance": {
+  "kind": "exact"
+ },
+ "arrays": {
+  "in_compressed_ids": {
+   "dtype": "int64",
+   "shape": [
+    14
+   ]
+  },
+  "out_hash_ids": {
+   "dtype": "int64",
+   "shape": [
+    14,
+    2,
+    4
+   ]
+  }
+ }
+}

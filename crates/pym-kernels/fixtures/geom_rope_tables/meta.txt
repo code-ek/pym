@@ -1,0 +1,18 @@
+P rd 64
+P swa.base 10000
+P swa.original_seq_len 0
+P swa.factor 16
+P swa.beta_fast 32
+P swa.beta_slow 1
+P yarn.base 160000
+P yarn.original_seq_len 65536
+P yarn.factor 16
+P yarn.beta_fast 32
+P yarn.beta_slow 1
+A in_positions int64 1 11
+A out_inv_freq_swa float64 1 32
+A out_cos_swa float64 2 11 32
+A out_sin_swa float64 2 11 32
+A out_inv_freq_yarn float64 1 32
+A out_cos_yarn float64 2 11 32
+A out_sin_yarn float64 2 11 32

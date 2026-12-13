@@ -1,0 +1,81 @@
+{
+ "name": "toy_indexer_topk",
+ "op": "indexer_topk",
+ "scale": "toy",
+ "params": {
+  "ratio": 2,
+  "topk": 4,
+  "candidate_blocks": 3,
+  "block_size": 2,
+  "offset": 1000,
+  "rule": "score[t,n]=sum_h relu(q_h.k_n)*w_h, positions n >= (pos+1)//ratio are -inf, candidate blocks = best blocks by max score with the newest block pinned, final top-k sorted by position, unreachable -> -1, others + offset. No score ties in this data.",
+  "tie_break": "lower index wins (implementation defined in the real kernel)"
+ },
+ "tolerance": {
+  "kind": "mixed",
+  "exact": [
+   "out_candidate_mask",
+   "out_idx_full",
+   "out_idx_candidates"
+  ],
+  "rel_l2": 1e-05
+ },
+ "arrays": {
+  "in_q": {
+   "dtype": "float32",
+   "shape": [
+    12,
+    4,
+    32
+   ]
+  },
+  "in_k": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    32
+   ]
+  },
+  "in_w": {
+   "dtype": "float32",
+   "shape": [
+    12,
+    4
+   ]
+  },
+  "in_compress_len": {
+   "dtype": "int64",
+   "shape": [
+    12
+   ]
+  },
+  "out_scores": {
+   "dtype": "float64",
+   "shape": [
+    12,
+    6
+   ]
+  },
+  "out_candidate_mask": {
+   "dtype": "uint8",
+   "shape": [
+    12,
+    6
+   ]
+  },
+  "out_idx_full": {
+   "dtype": "int64",
+   "shape": [
+    12,
+    4
+   ]
+  },
+  "out_idx_candidates": {
+   "dtype": "int64",
+   "shape": [
+    12,
+    4
+   ]
+  }
+ }
+}

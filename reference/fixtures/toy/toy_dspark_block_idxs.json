@@ -1,0 +1,31 @@
+{
+ "name": "toy_dspark_block_idxs",
+ "op": "dspark_block_idxs",
+ "scale": "toy",
+ "params": {
+  "meaning": "kv rows a draft block reads at decode position sp: the last `win` main kv rows by position, plus all block rows (10000000+i = block row i). Draft rows are NOT causal inside the block"
+ },
+ "tolerance": {
+  "kind": "exact"
+ },
+ "arrays": {
+  "out_rows_pos1": {
+   "dtype": "int64",
+   "shape": [
+    5
+   ]
+  },
+  "out_rows_pos6": {
+   "dtype": "int64",
+   "shape": [
+    10
+   ]
+  },
+  "out_rows_pos17": {
+   "dtype": "int64",
+   "shape": [
+    11
+   ]
+  }
+ }
+}

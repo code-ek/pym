@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 385" width="880" height="385" role="img" aria-label="Pym Hybrid MoE Inference Progression on 2x NVIDIA A10-24Q (No NVLink)">
+  <defs>
+    <linearGradient id="pymSpecGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="pymPlainGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="0" y="0" width="880" height="385" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="28" y="38" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700">
+    Pym vs. Baselines on 2x NVIDIA A10-24Q (No NVLink)
+  </text>
+  <text x="28" y="60" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
+    320.26 GB DeepSeek-V4.1-Flash (Q2_K/IQ2/IQ3 MoE, 384 experts top-6)  |  47.44 GiB VRAM + 2x EPYC 74F3  |  batch=1, exact lossless parity
+  </text>
+
+  <!-- Vertical Grid Lines (0, 20, 40, 60 tok/s -> x = 265 + val * 500 / 70) -->
+  <g stroke="#21262d" stroke-width="1">
+    <line x1="265" y1="95" x2="265" y2="320"/>
+    <line x1="407.9" y1="95" x2="407.9" y2="320" stroke-dasharray="3,3"/>
+    <line x1="550.7" y1="95" x2="550.7" y2="320" stroke-dasharray="3,3"/>
+    <line x1="693.6" y1="95" x2="693.6" y2="320" stroke-dasharray="3,3"/>
+  </g>
+
+  <!-- External Reviewer Estimated Ceiling Band (52 to 58 tok/s) -->
+  <rect x="636.4" y="95" width="42.9" height="225" fill="#f59e0b" fill-opacity="0.10"/>
+  <line x1="636.4" y1="95" x2="636.4" y2="320" stroke="#f59e0b" stroke-width="1.25" stroke-dasharray="4,4"/>
+  <line x1="679.3" y1="95" x2="679.3" y2="320" stroke="#f59e0b" stroke-width="1.25" stroke-dasharray="4,4"/>
+  <text x="657.8" y="88" text-anchor="middle" fill="#f59e0b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">
+    Est. Ceiling (52-58)
+  </text>
+
+  <!-- Row 1: llama.cpp mainline (17.1 tok/s) -->
+  <text x="28" y="122" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">llama.cpp (mainline)</text>
+  <text x="28" y="137" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Plain decode (code)</text>
+  <rect x="265" y="109" width="122.1" height="26" rx="5" fill="#484f58"/>
+  <text x="397" y="127" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">17.1 tok/s (1.00x)</text>
+
+  <!-- Row 2: Stock maya-ds4 (20.6 tok/s) -->
+  <text x="28" y="167" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">maya-ds4 (stock)</text>
+  <text x="28" y="182" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Unpatched baseline</text>
+  <rect x="265" y="154" width="147.1" height="26" rx="5" fill="#6e7681"/>
+  <text x="422" y="172" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">20.6 tok/s (1.20x)</text>
+
+  <!-- Row 3: Our 9-patch maya-ds4 fork (25.9 tok/s) -->
+  <text x="28" y="212" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">maya-ds4 (our 9-patch fork)</text>
+  <text x="28" y="227" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Plain decode, 4-NUMA</text>
+  <rect x="265" y="199" width="185.0" height="26" rx="5" fill="#8b949e"/>
+  <text x="460" y="217" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">25.9 tok/s (1.51x)</text>
+
+  <!-- Row 4: Pym Plain Decode (40.07 tok/s) -->
+  <text x="28" y="257" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Pym (Plain Decode)</text>
+  <text x="28" y="272" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Rust + CUDA 12.8, 76.2% VRAM hit</text>
+  <rect x="265" y="244" width="286.2" height="26" rx="5" fill="url(#pymPlainGrad)"/>
+  <text x="561" y="262" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">40.07 tok/s (2.34x)</text>
+
+  <!-- Row 5: Pym Speculative Decode (65.50 tok/s) -->
+  <text x="28" y="302" fill="#22c55e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Pym (DSpark Lossless)</text>
+  <text x="28" y="317" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">EXACT_LOSSLESS_MATCH=true, 8.9us AR</text>
+  <rect x="265" y="289" width="467.9" height="26" rx="5" fill="url(#pymSpecGrad)"/>
+  <text x="742" y="307" fill="#22c55e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">65.50 tok/s (3.83x)</text>
+
+  <!-- X-axis ticks -->
+  <g fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="middle">
+    <text x="265" y="339">0</text>
+    <text x="407.9" y="339">20</text>
+    <text x="550.7" y="339">40</text>
+    <text x="693.6" y="339">60 tok/s</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="28" y="365" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">
+    All bars represent MEASURED throughput on identical 2x A10-24Q + 2x EPYC 74F3 hardware. Amber band shows external reviewer estimated ceiling (52-58 tok/s).
+  </text>
+</svg>

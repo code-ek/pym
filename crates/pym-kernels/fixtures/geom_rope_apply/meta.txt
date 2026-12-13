@@ -1,0 +1,5 @@
+P rd 64
+A in_x float32 3 6 4 512
+A in_positions int64 1 6
+A out_fwd float64 3 6 4 512
+A out_inv_of_fwd float64 3 6 4 512

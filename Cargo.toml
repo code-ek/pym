@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = ["crates/pym-gguf", "crates/pym-kernels", "crates/pym-cpu", "crates/pym-sim", "crates/pym-runtime", "crates/pym-engine"]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"

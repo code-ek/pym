@@ -1,0 +1,45 @@
+{
+ "name": "toy_rope_apply",
+ "op": "rope_apply",
+ "scale": "toy",
+ "params": {
+  "rd": 16,
+  "meaning": "rotate the LAST rd values of every head as adjacent pairs, inverse removes it"
+ },
+ "tolerance": {
+  "kind": "norm",
+  "rel_l2": 1e-05
+ },
+ "arrays": {
+  "in_x": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    4,
+    64
+   ]
+  },
+  "in_positions": {
+   "dtype": "int64",
+   "shape": [
+    6
+   ]
+  },
+  "out_fwd": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    4,
+    64
+   ]
+  },
+  "out_inv_of_fwd": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    4,
+    64
+   ]
+  }
+ }
+}

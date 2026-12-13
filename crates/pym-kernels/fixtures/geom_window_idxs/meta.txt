@@ -1,0 +1,11 @@
+P window 128
+A out_ring_prefill_T1 int64 2 1 1
+A out_ring_prefill_T125 int64 2 125 125
+A out_ring_prefill_T128 int64 2 128 128
+A out_ring_prefill_T133 int64 2 133 128
+A out_ring_decode_pos0 int64 2 1 128
+A out_ring_decode_pos3 int64 2 1 128
+A out_ring_decode_pos127 int64 2 1 128
+A out_ring_decode_pos128 int64 2 1 128
+A out_ring_decode_pos386 int64 2 1 128
+A out_positions_0_to_win_plus_2 int64 2 131 128

@@ -1,0 +1,19 @@
+[package]
+name = "pym-cpu"
+version = "0.0.1"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+pym-gguf = { path = "../pym-gguf", optional = true }
+
+[features]
+# adapter that serves experts straight from memory mapped GGUF files (src/gguf_adapter.rs)
+gguf = ["dep:pym-gguf"]
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
+
+[[bin]]
+name = "pym-cpu-bench"
+path = "src/bin/bench.rs"

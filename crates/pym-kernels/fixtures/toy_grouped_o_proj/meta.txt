@@ -1,0 +1,5 @@
+P groups 2
+P o_lora 32
+A in_o float32 3 6 4 64
+A w_wo_a float32 2 64 128
+A out_y float64 2 6 64

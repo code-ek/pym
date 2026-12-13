@@ -1,0 +1,700 @@
+{
+ "L0_attn_norm.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L0_attn_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L0_embed.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L0_expert_0_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   7,
+   128
+  ]
+ },
+ "L0_expert_1_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   5,
+   128
+  ]
+ },
+ "L0_expert_2_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   6,
+   128
+  ]
+ },
+ "L0_expert_3_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   5,
+   128
+  ]
+ },
+ "L0_expert_4_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   12,
+   128
+  ]
+ },
+ "L0_expert_5_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   8,
+   128
+  ]
+ },
+ "L0_expert_6_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   2,
+   128
+  ]
+ },
+ "L0_expert_7_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   3,
+   128
+  ]
+ },
+ "L0_ffn_norm.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L0_hc_in.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   4,
+   128
+  ]
+ },
+ "L0_layer_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   4,
+   128
+  ]
+ },
+ "L0_moe_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L0_router_logits.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   8
+  ]
+ },
+ "L0_router_topk_ids.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   2
+  ]
+ },
+ "L1_attn_norm.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L1_attn_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L1_expert_0_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   2,
+   128
+  ]
+ },
+ "L1_expert_1_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   5,
+   128
+  ]
+ },
+ "L1_expert_2_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   2,
+   128
+  ]
+ },
+ "L1_expert_3_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   7,
+   128
+  ]
+ },
+ "L1_expert_4_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   11,
+   128
+  ]
+ },
+ "L1_expert_5_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   6,
+   128
+  ]
+ },
+ "L1_expert_6_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   12,
+   128
+  ]
+ },
+ "L1_expert_7_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   3,
+   128
+  ]
+ },
+ "L1_ffn_norm.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L1_hc_in.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   4,
+   128
+  ]
+ },
+ "L1_layer_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   4,
+   128
+  ]
+ },
+ "L1_moe_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L1_router_logits.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   8
+  ]
+ },
+ "L1_router_topk_ids.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   2
+  ]
+ },
+ "L2_attn_norm.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L2_attn_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L2_expert_0_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   9,
+   128
+  ]
+ },
+ "L2_expert_1_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   7,
+   128
+  ]
+ },
+ "L2_expert_2_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   10,
+   128
+  ]
+ },
+ "L2_expert_3_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   8,
+   128
+  ]
+ },
+ "L2_expert_4_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   1,
+   128
+  ]
+ },
+ "L2_expert_5_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   5,
+   128
+  ]
+ },
+ "L2_expert_6_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   2,
+   128
+  ]
+ },
+ "L2_expert_7_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   6,
+   128
+  ]
+ },
+ "L2_ffn_norm.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L2_hc_in.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   4,
+   128
+  ]
+ },
+ "L2_layer_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   4,
+   128
+  ]
+ },
+ "L2_moe_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L2_router_logits.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   8
+  ]
+ },
+ "L2_router_topk_ids.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   2
+  ]
+ },
+ "L3_attn_norm.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L3_attn_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L3_expert_0_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   11,
+   128
+  ]
+ },
+ "L3_expert_1_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   7,
+   128
+  ]
+ },
+ "L3_expert_2_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   8,
+   128
+  ]
+ },
+ "L3_expert_3_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   1,
+   128
+  ]
+ },
+ "L3_expert_4_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   10,
+   128
+  ]
+ },
+ "L3_expert_5_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   5,
+   128
+  ]
+ },
+ "L3_expert_6_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   2,
+   128
+  ]
+ },
+ "L3_expert_7_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   4,
+   128
+  ]
+ },
+ "L3_ffn_norm.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L3_hc_in.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   4,
+   128
+  ]
+ },
+ "L3_layer_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   4,
+   128
+  ]
+ },
+ "L3_moe_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L3_router_logits.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   8
+  ]
+ },
+ "L3_router_topk_ids.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   2
+  ]
+ },
+ "L4_attn_norm.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L4_attn_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L4_expert_0_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   13,
+   128
+  ]
+ },
+ "L4_expert_1_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   6,
+   128
+  ]
+ },
+ "L4_expert_2_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   4,
+   128
+  ]
+ },
+ "L4_expert_3_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   6,
+   128
+  ]
+ },
+ "L4_expert_4_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   8,
+   128
+  ]
+ },
+ "L4_expert_5_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   9,
+   128
+  ]
+ },
+ "L4_expert_7_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   2,
+   128
+  ]
+ },
+ "L4_ffn_norm.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L4_hc_in.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   4,
+   128
+  ]
+ },
+ "L4_layer_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   4,
+   128
+  ]
+ },
+ "L4_moe_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L4_router_logits.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   8
+  ]
+ },
+ "L4_router_topk_ids.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   2
+  ]
+ },
+ "L5_attn_norm.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L5_attn_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L5_expert_0_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   7,
+   128
+  ]
+ },
+ "L5_expert_1_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   6,
+   128
+  ]
+ },
+ "L5_expert_2_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   3,
+   128
+  ]
+ },
+ "L5_expert_3_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   2,
+   128
+  ]
+ },
+ "L5_expert_4_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   9,
+   128
+  ]
+ },
+ "L5_expert_5_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   5,
+   128
+  ]
+ },
+ "L5_expert_6_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   7,
+   128
+  ]
+ },
+ "L5_expert_7_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   9,
+   128
+  ]
+ },
+ "L5_ffn_norm.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L5_hc_in.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   4,
+   128
+  ]
+ },
+ "L5_layer_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   4,
+   128
+  ]
+ },
+ "L5_moe_out.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L5_router_logits.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   8
+  ]
+ },
+ "L5_router_topk_ids.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   2
+  ]
+ },
+ "L6_final_norm.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   128
+  ]
+ },
+ "L6_logits.f32": {
+  "dtype": "float32",
+  "shape": [
+   24,
+   512
+  ]
+ }
+}

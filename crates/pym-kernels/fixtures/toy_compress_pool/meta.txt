@@ -1,0 +1,6 @@
+A in_kv_r2 float32 2 9 64
+A in_score_r2 float32 2 9 64
+A in_kv_r1 float32 2 5 64
+A in_score_r1 float32 2 5 64
+A out_latent_r2 float64 2 4 64
+A out_latent_r1 float64 2 5 64

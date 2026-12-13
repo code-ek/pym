@@ -1,0 +1,50 @@
+{
+ "name": "toy_fp4_quant_e4m3_b16",
+ "op": "fp4_quant_e4m3_b16",
+ "scale": "toy",
+ "params": {
+  "block": 16,
+  "scale_rule": "scale = e4m3_round(max(amax,6*2^-9)/6), nibble = e2m1_rne(clamp(x/scale))",
+  "meaning": "compressed main KV (global KV cache) quantisation"
+ },
+ "tolerance": {
+  "kind": "exact"
+ },
+ "arrays": {
+  "in_x": {
+   "dtype": "float32",
+   "shape": [
+    9,
+    64
+   ]
+  },
+  "out_nibbles": {
+   "dtype": "uint8",
+   "shape": [
+    9,
+    64
+   ]
+  },
+  "out_packed": {
+   "dtype": "uint8",
+   "shape": [
+    9,
+    32
+   ]
+  },
+  "out_scale": {
+   "dtype": "float64",
+   "shape": [
+    9,
+    4
+   ]
+  },
+  "out_dequant": {
+   "dtype": "float64",
+   "shape": [
+    9,
+    64
+   ]
+  }
+ }
+}

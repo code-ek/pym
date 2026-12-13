@@ -1,0 +1,34 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+*.pdb
+
+# Python / pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Caches, local artifacts & model weights
+_cache/
+*.gguf
+!crates/pym-gguf/testdata/real/*.head.gguf
+*.bin
+!crates/pym-gguf/testdata/**/*.bin
+!crates/pym-kernels/fixtures/**/*.bin
+!crates/pym-cpu/tests/fixtures/*.bin
+!reference/fixtures/toy/**/*.bin
+!reference/fixtures/toy_model/**/*.bin
+*.tar.gz
+*.zip
+*.npz
+!reference/data/engram_token_map_v41_flash_1017.npz
+!reference/fixtures/toy/**/*.npz
+!reference/fixtures/toy_model/**/*.npz
+
+# Secrets & local OS files
+.env
+.env.*
+.DS_Store
+*.swp

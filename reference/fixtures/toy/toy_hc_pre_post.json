@@ -1,0 +1,66 @@
+{
+ "name": "toy_hc_pre_post",
+ "op": "hc_pre_post",
+ "scale": "toy",
+ "params": {
+  "meaning": "hc_pre: y=sum_c pre[c]*x[c].  hc_post: out[j]=post[j]*y + sum_a comb[a,j]*x[a]"
+ },
+ "tolerance": {
+  "kind": "norm",
+  "rel_l2": 1e-05
+ },
+ "arrays": {
+  "in_x": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    4,
+    128
+   ]
+  },
+  "in_pre": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    4
+   ]
+  },
+  "in_y": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    128
+   ]
+  },
+  "in_post": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    4
+   ]
+  },
+  "in_comb": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    4,
+    4
+   ]
+  },
+  "out_hc_pre": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    128
+   ]
+  },
+  "out_hc_post": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    4,
+    128
+   ]
+  }
+ }
+}

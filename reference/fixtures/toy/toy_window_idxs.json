@@ -1,0 +1,84 @@
+{
+ "name": "toy_window_idxs",
+ "op": "window_idxs",
+ "scale": "toy",
+ "params": {
+  "window": 8,
+  "meaning": "which cache slots / positions a query reads. -1 = empty. ring layout = official ring buffer, positions layout = this reference's"
+ },
+ "tolerance": {
+  "kind": "exact"
+ },
+ "arrays": {
+  "out_ring_prefill_T1": {
+   "dtype": "int64",
+   "shape": [
+    1,
+    1
+   ]
+  },
+  "out_ring_prefill_T5": {
+   "dtype": "int64",
+   "shape": [
+    5,
+    5
+   ]
+  },
+  "out_ring_prefill_T8": {
+   "dtype": "int64",
+   "shape": [
+    8,
+    8
+   ]
+  },
+  "out_ring_prefill_T13": {
+   "dtype": "int64",
+   "shape": [
+    13,
+    8
+   ]
+  },
+  "out_ring_decode_pos0": {
+   "dtype": "int64",
+   "shape": [
+    1,
+    8
+   ]
+  },
+  "out_ring_decode_pos3": {
+   "dtype": "int64",
+   "shape": [
+    1,
+    8
+   ]
+  },
+  "out_ring_decode_pos7": {
+   "dtype": "int64",
+   "shape": [
+    1,
+    8
+   ]
+  },
+  "out_ring_decode_pos8": {
+   "dtype": "int64",
+   "shape": [
+    1,
+    8
+   ]
+  },
+  "out_ring_decode_pos26": {
+   "dtype": "int64",
+   "shape": [
+    1,
+    8
+   ]
+  },
+  "out_positions_0_to_win_plus_2": {
+   "dtype": "int64",
+   "shape": [
+    11,
+    8
+   ]
+  }
+ }
+}

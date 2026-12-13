@@ -1,0 +1,51 @@
+{
+ "name": "toy_sparse_attn",
+ "op": "sparse_attn",
+ "scale": "toy",
+ "params": {
+  "scale": 0.125,
+  "rule": "softmax over the valid slots plus one extra logit `sink` with a zero value row, all slots invalid -> zeros"
+ },
+ "tolerance": {
+  "kind": "norm",
+  "rel_l2": 2e-05
+ },
+ "arrays": {
+  "in_q": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    4,
+    64
+   ]
+  },
+  "in_kv": {
+   "dtype": "float32",
+   "shape": [
+    40,
+    64
+   ]
+  },
+  "w_sink": {
+   "dtype": "float32",
+   "shape": [
+    4
+   ]
+  },
+  "in_idx": {
+   "dtype": "int32",
+   "shape": [
+    6,
+    12
+   ]
+  },
+  "out_o": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    4,
+    64
+   ]
+  }
+ }
+}

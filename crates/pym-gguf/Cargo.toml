@@ -1,0 +1,15 @@
+[package]
+name = "pym-gguf"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+description = "Pym loader crate: GGUF reader, quantisation reference kernels, tokenizer and DeepSeek V4.1 chat template"
+
+[dependencies]
+fancy-regex = "0.20.2"
+memmap2 = "0.9.12"
+serde_json = { version = "1.0.154", features = ["preserve_order"] }
+
+[[bin]]
+name = "pym-inspect"
+path = "src/bin/pym-inspect.rs"

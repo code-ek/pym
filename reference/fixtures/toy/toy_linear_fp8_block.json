@@ -1,0 +1,50 @@
+{
+ "name": "toy_linear_fp8_block",
+ "op": "linear_fp8_block",
+ "scale": "toy",
+ "params": {
+  "meaning": "official linear() with fp8 weight: out = fake_quant_fp8(x, 32) @ dequant(W).T. out_plain skips the activation quantisation (the FP32 reference profile)",
+  "rounding": "official output is bf16, this fixture keeps float64"
+ },
+ "tolerance": {
+  "kind": "norm",
+  "rel_l2": 1e-05
+ },
+ "arrays": {
+  "in_x": {
+   "dtype": "float32",
+   "shape": [
+    6,
+    128
+   ]
+  },
+  "w_codes": {
+   "dtype": "uint8",
+   "shape": [
+    96,
+    128
+   ]
+  },
+  "w_scale": {
+   "dtype": "uint8",
+   "shape": [
+    3,
+    4
+   ]
+  },
+  "out_actquant": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    96
+   ]
+  },
+  "out_plain": {
+   "dtype": "float64",
+   "shape": [
+    6,
+    96
+   ]
+  }
+ }
+}
